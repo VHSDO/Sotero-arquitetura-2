@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sotero Arquitetos</title>
+    <link rel="stylesheet" href="header-footer.css">
+    <link rel="stylesheet" href="projetos.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<header class="cabecalho-home">
+
+    <div class="logo">
+      <a href="index.html"><img src="marca.png" alt="Logo"></a>
+    </div>
+
+    <div class="idioma">
+      <button id="toggleLang" class="btn btn-light fw-bold shadow" class="idioma">EN</button>
+    </div>
+
+    <div class="side">
+      <button class="side-bar" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuLateral">
+        <img src="sidebar.svg" alt="Menu">
+      </button>
+      <div class="offcanvas offcanvas-start" tabindex="-1" id="menuLateral">
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title"><img src="marca.png" alt="Logo"></h5>
+        </div>
+        <div class="offcanvas-body menu-lateral">
+          <a href="index.html" class="menu-btn">Home</a>
+          <a href="sobre.html" class="menu-btn">Sobre Nós</a>
+          <a href="projetos.html" class="menu-btn">Projetos</a>
+          <a href="ficha.html" class="menu-btn">Casa Bomba</a>
+        </div>
+      </div>
+    </div>
+</header>
+
+<main>
+    <div class="barra-de-ferramentas">
+      <h1 data-pt="<strong>PROJETOS</strong" data-en="<strong>PROJECTS</strong>"><strong>PROJETOS</strong></h1>
+      <div>
+        <button id="btnGrade" class="caixa ativo"><img src="box.svg" alt="Grade"></button>
+        <button id="btnLista"><img src="lista.svg" alt="Lista"></button>
+      </div>
+    </div>
+    <div id="visaoGrade" class="visao-grade"></div>
+    <div id="visaoLista" class="visao-lista" style="display:none;">
+      <table>
+        <thead>
+          <tr>
+            <th data-pt="<strong>PROJETOS</strong>" data-en="<strong>PROJECTS</strong"><strong>PROJETOS</strong></th>
+            <th data-pt="<strong>TIPO</strong" data-en="<strong>TYPE</strong"><strong>TIPO</strong></th>
+            <th data-pt="<strong>ANO</strong" data-en="<strong>YEAR</strong>"><strong>ANO</strong></th>
+            <th><strong>STATUS</strong></th>
+          </tr>
+        </thead>
+        <tbody id="tabelaProjetos"></tbody>
+      </table>
+    </div>
+</main>
+<footer>
+    <div class="Marca">
+      <img src="marcaquadrada.png" alt="">
+      <p>
+        ARQUITETURA | URBANISMO 
+        <br>
+        ARCHITECTURE | URBAN DESIGN 
+        <br>
+        BRAZILIAN AND INTERNATIONAL OFFICE.
+      </p>
+    </div>
+    <div class="rede-social">
+      <div>
+        <p
+        data-pt="Rua Alagoinhas, 339, Rio Vermelho, <br>
+        Salvador, Bahia ,Brasil 41940-620" 
+        data-en="Rua Alagoinhas, 339, Rio Vermelho, <br>
+        Salvador, Bahia ,Brazil 41940-620">Rua Alagoinhas, 339, Rio Vermelho, <br> 
+            Salvador, Bahia, Brazil 41940-620</p>
+      </div>
+      <div class="telefone">
+        <img src="telefone.png" alt=""> 
+        <label>71 3321-0987</label>
+      </div>
+      <div class="instagram">
+        <img src="insta.png" alt=""> 
+        <a href="https://www.instagram.com/soteroarquitetos/" target="_blank">@soteroarquitetos</a>
+      </div>
+    </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="projetos.js"></script>
+<script src="mudaridioma.js"></script>
+</body>
+</html>

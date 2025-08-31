@@ -1,0 +1,169 @@
+* {
+    font-style: normal;
+    font-weight: 200;
+}
+strong {
+    font-weight: bolder;
+}
+
+.idiom{
+    color: black;
+}
+
+.baner-1 {
+    position: relative;
+}
+.baner-1 img {
+    width: 100%;
+}
+
+.baner-1 {
+  overflow: hidden;
+}
+
+.baner-1 img {
+  object-fit: cover;
+}
+
+.texto-porcima {
+    position: absolute;
+    background: white;
+    margin: 60px 0 0 50px;
+    top: 47%;
+    left: 9%;
+    width: 280px;
+    height: 200px;
+}
+.texto-porcima h2 {
+    color: black;
+    text-decoration: none;
+}
+.texto-porcima p {
+    color: black;
+    text-decoration: none;
+}
+
+.texto-mobile {
+    display: none;
+}
+.texto-porcima:hover {
+    cursor: pointer;
+    width: 300px;
+    height: 320px;
+}
+.texto-maior {
+    padding-top: 30px;
+    padding-left: 30px;
+    position: absolute;
+    top: 0;
+}
+.texto-menor {
+    padding-left: 30px;
+    position: absolute;
+    bottom: 0;
+}
+.baner-2 {
+    display: flex;
+    justify-content: space-evenly;
+}
+.texto-2 {
+    width: 600px;
+    height: 500px;
+    margin-left: 50px;
+    border-left: #444B54 solid;
+    border-bottom: #444B54 solid;
+}
+.texto-2 h2 {
+    padding-left: 100px;
+    padding-top: 150px;
+    padding-bottom: 20px;
+    color: #3C3C3B;
+}
+.texto-2 p {
+    padding-left: 100px;
+    color: #444B54;
+}
+.imagem-2 {
+    width: 600px;
+}
+.imagem-2 img {
+    margin-top: 70px;
+    padding-left: 50px;
+    margin-bottom: 70px;
+    width: 500px;
+}
+@media(min-width:851px) and (max-width:1354px) {
+    .texto-porcima {
+        top: 30%;
+        height: 200px;
+    }
+    .texto-porcima h2 {
+        color: black;
+        text-decoration: none;
+    }
+    .texto-porcima p {
+        color: black;
+        text-decoration: none;
+    }
+    .imagem-2 {
+        width: 300px;
+    }
+    .imagem-2 img {
+        width: 300px;
+    }
+    .texto-2 {
+        width: 300px;
+        height: 400px;
+    }
+    .texto-2 h2 {
+        padding: 100px 0 0 100px;
+        font-size: 15px;
+        text-align: center;
+    }
+    .texto-2 p {
+        text-align: center;
+        font-size: smaller;
+    }
+}
+@media (max-width:851px) {
+    html {
+        overflow-x: hidden;
+    }
+
+    .texto-2 {
+        border: 0;
+    }
+    .texto-mobile {
+        border: 2px #3C3C3B solid;
+        margin: 0 0 20px 0;
+        display: block;
+        text-align: center;
+    }
+    .texto-mobile a {
+        text-decoration: none;
+    }
+    .texto-mobile-2 h2 {
+        color: black;
+        margin: 10px 0 10px 0;
+    }
+    .texto-mobile-3 p {
+        color: black;
+        text-decoration: none;
+        margin: 0 0 10px 0;
+    }
+    .texto-porcima {
+        display: none;
+    }
+    .texto-2 p {
+        text-align: center;
+        padding-left: 20px;
+    }
+    .imagem-2 {
+        margin-top: 20px;
+        width: 50%;
+        margin: 0 auto;
+    }
+    .imagem-2 img {
+        width: 300px;
+    }
+}

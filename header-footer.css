@@ -1,0 +1,161 @@
+header {
+  align-items: center;
+  justify-content: space-between;
+  display: flex;
+  padding: 20px 100px;
+}
+.cabecalho-dois {
+  border-bottom: 0.5px solid #E5E5E5;
+}
+.logo {
+  margin-top: 20px;
+  width: 250px;
+}
+.side-bar {
+  background-color: white;
+  border: none;
+  cursor: pointer;
+}
+.side-bar img {
+  width: 35px;
+}
+.menu-lateral {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 30px;
+}
+.menu-btn {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  text-align: center;
+  border: 1px solid #444B54;
+  background: #fff;
+  color: #333;
+  font-weight: bold;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+.menu-btn:hover {
+  background: #444B54;
+  color: #fff;
+}
+.linha-comeco {
+  margin: 0 auto !important;
+}
+footer {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto 0 auto;
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px #E5E5E5 solid;
+}
+.Marca {
+  display: flex;
+  gap: 15px;
+}
+.Marca p {
+  margin-top: 20px;
+}
+.rede-social {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;  
+}
+.telefone,
+.instagram {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.instagram a {
+  color: black;
+  text-decoration: none;
+  font-weight: bold;
+}
+.instagram a:hover {
+  text-decoration: underline;
+}
+@media (max-width:851px) {
+  .logo img {
+    width: 250px;
+  }
+  .side-bar img {
+    width: 30px;
+  }
+  header {
+    align-items: center;
+    justify-content: space-between;
+    display: flex;
+    padding: 0 0 0 0;
+  }
+  .cabecalho-home {
+    padding: 0;
+  }
+  .cabecalho-dois .logo {
+    margin: 10px 0;
+    width: 150px;
+  }
+  .baner-2 {
+    flex-direction: column;
+  }
+  .baner-2 .texto-2 {
+    width: 100%;
+    height: auto;
+    margin: 0;
+  }
+  .side-bar {
+    width: 50px;
+  }
+  .baner-2 .texto-2 h2 {
+    font-size: 16px;
+    text-align: center;
+    margin: 8px 0;
+    padding: 0;
+  }
+  .baner-2 .texto-2 p {
+    margin: 0;
+    font-size: 14px;
+    padding: 10px;
+  }
+  .imagem-2 img {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+  }
+  footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    padding: 20px;
+    background: #ffffff;
+    width: 100%;
+    border-top: 1px solid #E5E5E5;
+  }
+  footer .Marca img {
+    max-width: 100px;
+    height: auto;
+  }
+  .Marca p {
+    font-size: smaller;
+  }
+  footer .rede-social div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+  footer .rede-social img {
+    max-width: 22px;
+    height: auto;
+  }
+  footer .rede-social img {
+    max-width: 22px;
+    height: auto;
+  }
+}

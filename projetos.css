@@ -1,0 +1,101 @@
+* {
+    font-style: normal;
+    font-weight: 200;
+}
+strong {
+    font-weight: bolder;
+}
+.barra-de-ferramentas {
+    border-bottom: #999999 solid;
+    max-width: 1100px;
+    margin: 50px auto 20px auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+hr {
+    max-width: 1100px;
+    color: #E5E5E5;
+}
+button {
+    padding: 0;
+    border: 0;
+    background: white;
+    cursor: pointer;
+}
+.barra-de-ferramentas .caixa {
+    padding-right: 20px;
+}
+button:hover img {
+    width: 50px;
+    height: 50px;
+}
+button.ativo img {
+    border: #E5E5E5 solid;
+}
+.visao-grade {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    padding-left: 50px;
+    margin-bottom: 100px;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+.cartao img {
+    position: relative;
+    width: 300px;
+    height: auto;
+    display: block;
+    transition: all 0.3s ease;
+}
+.cartao img:hover {
+    width: 315px;
+}
+.visao-lista {
+    max-width: 1100px;
+    padding-bottom: 100px;
+    margin: 0 auto;
+}
+.visao-lista table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.visao-lista th,
+.visao-lista td {
+  border-bottom: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+  transition: all 0.3 ease;
+}
+.visao-lista td:hover {
+    height: 70px;
+}
+tbody td {
+    color: #999999;
+}
+@media (max-width:851px) {
+    .visao-grade {
+        padding: 0;
+    }
+
+    .visao-grade {
+        display: grid;
+        align-items: center;
+    }
+    .barra-de-ferramentas {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+    .barra-de-ferramentas div {
+        margin-bottom: 20px;
+    }
+    .barra-de-ferramentas h1 {
+        margin: 20px 0 50px 0;
+    }
+    .cartao img {
+        width: 100%;
+        height: auto;
+    }
+}
